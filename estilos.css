@@ -1,0 +1,96 @@
+body {
+    background-color: black;
+    align-items: center;
+    justify-content: center
+    height: 100vh;
+    flex-basis: 100%;
+}
+section {
+    
+}
+.encabezado {
+    margin: 0px ;
+    padding: 20px;
+    box-shadow: 0 0 0 1px rgb(10, 10, 10);
+    background-color: rgb(0, 0, 0);
+    width: 100%;
+}
+.titulo{
+    font-size: 70px;
+    text-align: center;
+    color: blueviolet;
+}
+.eslogan {
+    font-size: 30px;
+    text-align: center;
+    color: darkorange;
+    
+}
+.bienvenida {
+    color: rgb(219, 214, 214);
+    font-size: 20px;
+}
+.imagenes {
+    display: flex;
+    gap: 5px;
+    overflow-x: scroll;
+    width: 100%;
+    scroll-snap-type: x mandatory;
+    
+}
+footer{
+    background-color: aliceblue;
+    padding: auto;
+    justify-content: center;
+
+}
+.pie{
+    display: flex;
+    justify-content: center
+   }
+img {
+    width: 1000000px;
+    object-fit: cover;
+    height: 500px;
+    filter: drop-shadow(1px 1px 5px rgb(249, 248, 248));
+}
+.imagenes>div{
+    scroll-snap-align: center;
+    min-width: 300px;
+    margin: 10px;
+    background-color: rgb(68, 130, 184);
+}
+.facebook{
+    width: 40px;
+    height: 40px;
+   margin: 0 10px;
+    
+}
+.instagram {
+   width: 40px ;
+   height: 40px;
+   margin: 0 10px;
+}
+.tiktok{
+    width: 45px;
+    height: 45px;
+    margin: 0 10px;
+}
+.navegacion {
+    display: inline-block;
+  padding: 10px 20px;
+  background-color: #fafafa;
+  color: #fff;
+  text-align: center;
+  text-decoration: none;
+  border: none;
+  border-radius: 900px;
+  cursor: pointer;
+}
+
+.boton:hover {
+  background-color: #3e8e41;
+}
+.inicio{
+    color: rgb(255, 42, 0);
+}
