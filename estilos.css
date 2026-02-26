@@ -1,5 +1,5 @@
 body {
-    background-color: black;
+    background-color: white;
     align-items: center;
     justify-content: center
     height: 100vh;
@@ -93,4 +93,5 @@ img {
 }
 .inicio{
     color: rgb(255, 42, 0);
+
 }
